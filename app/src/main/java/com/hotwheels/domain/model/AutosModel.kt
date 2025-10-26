@@ -1,7 +1,6 @@
 package com.hotwheels.domain.model
 
 import androidx.room.Entity
-import androidx.room.Ignore
 import androidx.room.PrimaryKey
 
 @Entity(tableName = "autos_table")
@@ -19,9 +18,3 @@ data class AutosModel(
     //    Ahora es solo una propiedad de la clase que Room ignorará por completo.
 
 }
-
-// La clase AutosErrores no necesita cambios
-data class AutosErrores(
-    val nombrePersonalizado: String? = null,
-    val imagen: String? = null
-)

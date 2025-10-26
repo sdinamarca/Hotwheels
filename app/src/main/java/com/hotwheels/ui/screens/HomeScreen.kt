@@ -1,6 +1,7 @@
 package com.hotwheels.ui.screens
 
 
+import android.annotation.SuppressLint
 import android.app.Activity
 import androidx.compose.foundation.layout.*
 import androidx.compose.material3.Button
@@ -17,6 +18,7 @@ import com.hotwheels.navigation.Screen // Asumiendo que tu sealed class está en
 import androidx.compose.material3.Text
 
 
+@SuppressLint("ContextCastToActivity")
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun HomeScreen(navController: NavController) {
