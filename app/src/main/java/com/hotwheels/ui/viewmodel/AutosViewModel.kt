@@ -32,12 +32,6 @@ class AutosViewModel(private val repository: AutosRepository) : ViewModel() {
             }
         }
     }
-
-    fun eliminarTodo() {
-        viewModelScope.launch {
-            repository.eliminarTodo()
-        }
-    }
 }
 
 // Factory para ViewModel

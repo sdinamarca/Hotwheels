@@ -14,13 +14,10 @@ data class AutosModel(
     // 1. Añade un constructor secundario vacío.
     //    Room lo necesita para poder crear la instancia inicial.
     //    @JvmOverloads también ayuda a la interoperabilidad.
-    @JvmOverloads
-    constructor() : this(0, "", "")
 
     // 2. Mueve el campo 'errores' fuera del constructor primario.
     //    Ahora es solo una propiedad de la clase que Room ignorará por completo.
-    @Ignore
-    val errores: AutosErrores = AutosErrores()
+
 }
 
 // La clase AutosErrores no necesita cambios
