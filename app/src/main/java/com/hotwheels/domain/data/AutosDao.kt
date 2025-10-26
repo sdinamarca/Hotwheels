@@ -20,3 +20,4 @@ interface AutoDao {
     @Query("DELETE FROM autos_table")
     suspend fun eliminarTodo()
 }
+

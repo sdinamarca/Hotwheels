@@ -48,6 +48,7 @@ fun HotwheelsTheme(
 
         darkTheme -> DarkColorScheme
         else -> DarkColorScheme
+
     }
 
     MaterialTheme(

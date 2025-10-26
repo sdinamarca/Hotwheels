@@ -10,7 +10,6 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.unit.dp
 import coil.compose.rememberAsyncImagePainter
-
 @Composable
 fun ItemCard(title: String, imageUrl: String, modifier: Modifier = Modifier) {
     Card(modifier = modifier) {

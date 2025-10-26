@@ -50,3 +50,4 @@ class AutosViewModelFactory(private val repository: AutosRepository) : ViewModel
         throw IllegalArgumentException("Unknown ViewModel class")
     }
 }
+

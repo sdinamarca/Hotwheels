@@ -5,3 +5,4 @@ import com.hotwheels.domain.model.AutosModel
 data class AutoState(
     val autos: List<AutosModel> = emptyList())
 
+

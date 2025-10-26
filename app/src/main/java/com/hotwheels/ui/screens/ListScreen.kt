@@ -55,3 +55,4 @@ fun ListScreen(navController: NavController, autos: List<AutosModel>) {
         }
     }
 }
+
